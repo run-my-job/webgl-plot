@@ -1,14 +1,9 @@
 name: "Code scanning"
 
-on:
-  push:
-  pull_request:
-  schedule:
-    - cron: "0 9 * * 1"
-
+on: push
 jobs:
   CodeQL-Build:
-    runs-on: ubuntu-latest
+    runs-on: puzl-ubuntu-latest
 
     steps:
       - name: Checkout repository
